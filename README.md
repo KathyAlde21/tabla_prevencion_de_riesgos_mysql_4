@@ -127,7 +127,8 @@ VALUES
     │   ├── consulta_cinco.sql
     │   ├── consulta_cinco_con_registros.sql
     │   ├── consulta_seis.sql    
-    │   └── consulta_siete.sql
+    │   ├── consulta_siete.sql    
+    │   └── todas_las_consultas_ejecutadas.sql
     ├── 📁tabla_capacitaciones
     │   ├── tabla_capacitaciones.sql
     │   └── alimentando_tabla_capacitaciones.sql
