@@ -110,11 +110,10 @@ VALUES
 │    ├── consulta_uno.sql
 │    ├── consulta_dos.sql
 │    ├── consulta_tres.sql
-│    ├── consulta_tres_ejecutada.sql
-│    ├── consulta_cuatro_ejecutada.sql
-│    ├── consulta_cinco_ejecutada.sql
-│    ├── consulta_seis_ejecutada.sql
-│    ├── consulta_siete_ejecutada.sql
+│    ├── consulta_cuatro.sql
+│    ├── consulta_cinco.sql
+│    ├── consulta_seis.sql
+│    ├── consulta_siete.sql
 │    └── eer_diagram.jpg
 └── 📁mysql
     ├── eer_diagram.mwb
